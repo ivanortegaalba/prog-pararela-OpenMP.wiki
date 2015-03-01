@@ -1,1 +1,1 @@
-[Añadir a cola del Grip. Script]()
+[Añadir a cola del Grip. Script](https://github.com/ivanortegaalba/prog-pararela-OpenMP/wiki/Poniendo-en-cola-los-trabajos-en-el-Grid-autom%C3%A1ticamente.)

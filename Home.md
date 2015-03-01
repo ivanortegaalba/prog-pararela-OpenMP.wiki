@@ -1,2 +1,2 @@
 Aprendendo a programar en paralelo con OpenMP
-[Script de sincronización]()
+1. [Script de sincronización](https://github.com/ivanortegaalba/prog-pararela-OpenMP/wiki/Poniendo-en-cola-los-trabajos-en-el-Grid-autom%C3%A1ticamente.)

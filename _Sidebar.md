@@ -1,1 +1,1 @@
-Añadir a cola del Grip. Script
+[Añadir a cola del Grip. Script]()
